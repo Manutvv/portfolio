@@ -17,6 +17,21 @@ My personal portfolio site, built with **React**, **TypeScript** and **Vite**.
 | **Jarvis** | An always-on voice assistant for my laptop: wake word, speech-to-text, AI agent, spoken replies |
 | **Abstract** | A landing page in plain HTML and CSS (school project), [live here](https://manutvv.github.io/portfolio/projects/abstract/) |
 
+## How it works
+
+```
+src/data/projects.ts  ──►  App.tsx  ──►  ProjectCard × 4, Skills, Contact
+  (typed content)          (layout)       (render the data)
+```
+
+- **Content is data.** Every project is an object in `src/data/projects.ts` that has to match the `Project` type (title, tagline, highlights, tech stack, optional links). TypeScript refuses to build if a project is missing a field, so a broken card can't be published by accident.
+- **Components render the data.** `App.tsx` maps over the project list and renders one `ProjectCard` per project. Adding a project never needs new HTML, just a new object in the list.
+- **One page, anchor navigation.** The header links jump to `#projects`, `#skills` and `#contact`, with smooth scrolling. The header is `position: sticky`, so it stays visible while you scroll.
+- **Styling.** Plain CSS in `src/styles.css`. Colours, spacing and widths are CSS variables in `:root`, so the whole look can be changed in one place. The project grid uses `grid-template-columns: repeat(auto-fit, minmax(...))`, which drops from two columns to one on narrow screens without extra code. Animations are turned off for users who have "reduce motion" on.
+- **Build.** Vite compiles the TypeScript and JSX and bundles everything into a few static files in `dist/`. `base: "/portfolio/"` in `vite.config.ts` makes every link work under the `/portfolio/` path that GitHub Pages uses.
+- **Hosting.** `npm run deploy` builds the site and pushes `dist/` to the `gh-pages` branch, and GitHub Pages serves that branch. A `.nojekyll` file tells GitHub to serve the files as they are.
+- **The old Abstract page.** Files in `public/` are copied into the build unchanged, so the older plain HTML school project still works at its original address.
+
 ## Project structure
 
 ```

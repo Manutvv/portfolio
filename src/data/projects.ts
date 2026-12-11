@@ -61,8 +61,8 @@ export const projects: Project[] = [
     tagline: "A landing page built from scratch",
     context: "School project · Varia",
     description:
-      "A company landing page made with plain HTML and CSS, without frameworks, as practice in layout and responsive design.",
-    highlights: ["Semantic HTML", "Hand-written responsive CSS", "SVG icons"],
+      "A help center landing page made with plain HTML and CSS, without frameworks, as practice in turning a design into a page.",
+    highlights: ["Semantic HTML (header, main, footer)", "Hand-written CSS with Flexbox layouts", "SVG icons"],
     stack: ["HTML", "CSS"],
     links: [{ label: "View live", href: `${import.meta.env.BASE_URL}projects/abstract/` }],
   },
