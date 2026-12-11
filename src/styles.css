@@ -109,3 +109,5 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+.card-video { width: 100%; aspect-ratio: 16 / 9; border-radius: 8px; background: #000; margin-bottom: 18px; border: 1px solid var(--border); }

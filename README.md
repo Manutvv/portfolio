@@ -13,6 +13,7 @@ My personal portfolio site, built with **React**, **TypeScript** and **Vite**.
 | Project | What it is |
 |---|---|
 | **Route planning map** | Multi-stop routing with an Express API and a React + Leaflet map, built during my internship at CoreOrient |
+| **Agreed** | Contract app where everyone signs from their own phone, with tamper checks. [Code](https://github.com/Manutvv/agreed) |
 | **Hani Beauty & Hair** | Website and booking/review backend for a hair salon in Helsinki |
 | **Jarvis** | An always-on voice assistant for my laptop: wake word, speech-to-text, AI agent, spoken replies |
 | **Abstract** | A landing page in plain HTML and CSS (school project), [live here](https://manutvv.github.io/portfolio/projects/abstract/) |
@@ -20,7 +21,7 @@ My personal portfolio site, built with **React**, **TypeScript** and **Vite**.
 ## How it works
 
 ```
-src/data/projects.ts  ──►  App.tsx  ──►  ProjectCard × 4, Skills, Contact
+src/data/projects.ts  ──►  App.tsx  ──►  ProjectCard × 5, Skills, Contact
   (typed content)          (layout)       (render the data)
 ```
 

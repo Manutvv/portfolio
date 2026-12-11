@@ -6,6 +6,8 @@ export type Project = {
   highlights: string[];
   stack: string[];
   links?: { label: string; href: string }[];
+  /** Path to a demo video in public/videos, shown in the card */
+  video?: string;
   note?: string;
 };
 
@@ -24,6 +26,22 @@ export const projects: Project[] = [
     ],
     stack: ["React", "Node.js", "Express", "SQLite", "Leaflet", "OpenStreetMap"],
     note: "Company code, so the repository is private.",
+  },
+  {
+    title: "Agreed",
+    tagline: "Contracts that everyone signs from their own phone",
+    context: "Personal project · 2026",
+    description:
+      "Write down any agreement between people: selling a bike, renting out a flat, lending money or a car accident report. Everyone joins from their own phone with a one-time link or QR code, adds photos as evidence and signs. After that the contract is locked, and anyone in it can check that nothing was changed.",
+    highlights: [
+      "No accounts: each person gets a secret key, and the server only stores its SHA-256 hash",
+      "Photos come from the live camera and are fingerprinted, so they can't be swapped later",
+      "Each signature is tied to the exact content the person saw, and the contract locks when everyone has signed",
+      "Tamper check that re-hashes every photo and signature",
+      "Express + SQLite backend with automated API tests",
+    ],
+    stack: ["JavaScript", "Node.js", "Express", "SQLite", "Web Crypto"],
+    links: [{ label: "Code", href: "https://github.com/Manutvv/agreed" }],
   },
   {
     title: "Hani Beauty & Hair",
